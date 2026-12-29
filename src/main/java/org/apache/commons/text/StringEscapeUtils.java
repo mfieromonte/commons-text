@@ -570,10 +570,10 @@ public class StringEscapeUtils {
      * <p>
      * For example:
      * </p>
-     * <p>{@code "bread" &amp; "butter"}</p>
+     * <p>{@code "bread" & "butter"}</p>
      * becomes:
      * <p>
-     * {@code &quot;bread&quot; &amp;amp; &quot;butter&quot;}.
+     * {@code &quot;bread&quot; &amp; &quot;butter&quot;}.
      * </p>
      *
      * <p>Supports all known HTML 4.0 entities, including funky accents.
